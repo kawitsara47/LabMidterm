@@ -1,0 +1,36 @@
+/* ปิดการเลื่อนและตั้งค่าเต็มหน้าจอ */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden; /* ป้องกัน scroll */
+}
+
+/* Container หลักเต็มหน้าจอ */
+:host {
+  display: block;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;   /* เต็มความกว้าง viewport */
+  height: 100vh;  /* เต็มความสูง viewport */
+  background: url("/assets/images/bg.jpeg") no-repeat center center fixed;
+  background-size: cover;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+/* Header ภูเขา อยู่กับที่ */
+.header {
+  width: 100%;          /* เต็มความกว้าง container */
+  height: 460px;        /* ปรับสูงตามภาพให้เห็นทั้งหมด */
+  background: url("/assets/images/e4a8790137dd4dadac10e704e3d92700.png") no-repeat left top;
+  background-size: auto 100%; /* ความสูงเต็ม container, ความกว้างปรับอัตโนมัติ */
+  position: fixed;
+  top: 0;
+  left: 0;
+  margin: 0;
+  padding: 0;
+}
+

@@ -1,0 +1,17 @@
+<div class="login-card">
+    <img src="assets/images/logo.png" alt="Cafe Amazon Logo" class="logo">
+    <h2>ระบบพนักงาน</h2>
+    <form (ngSubmit)="onLogin()">
+        <div class="input-group">
+            <label for="email">ชื่อผู้ใช้</label>
+            <input type="text" id="email" name="email" [(ngModel)]="email" required>
+        </div>
+        <div class="input-group">
+            <label for="password">รหัสผ่าน</label>
+            <input type="password" id="password" name="password" [(ngModel)]="password" required>
+        </div>
+        <button type="submit" class="login-button">
+            <i class="fas fa-sign-in-alt"></i> เข้าสู่ระบบ
+        </button>
+    </form>
+</div>

@@ -1,0 +1,48 @@
+<div class="dashboard-container">
+   <header class="dashboard-header">
+        <div class="header-left">
+            <img src="assets/images/logo.png" alt="Cafe Amazon Logo" class="header-logo">
+            <div class="store-info">
+                <span class="store-name">Café Amazon @ CS-MSU</span>
+                <div class="user-info" *ngIf="user">
+                    <span class="user-name">{{ user()?.fullName }} ({{ user()?.position }})</span>
+                </div>
+            </div>
+        </div>
+        <button class="logout-button" (click)="logout()">ออกจากระบบ</button>
+    </header>
+
+  <main class="main-content">
+    <div class="menu-navigation">
+      <a routerLink="/dashboard" class="home-link">หน้าหลัก</a>
+      <span class="separator"> / </span>
+      <span class="current-menu">เมนู{{ menuDisplayName() }}</span>
+    </div>
+
+    <div class="menu-items-list">
+      <div *ngFor="let coffee of filteredCoffee()" class="coffee-row">
+        
+        <div class="img-section">
+          <img [src]="'assets/images/' + coffee.Image" 
+               class="coffee-img-250" 
+               (error)="onImageError($event)">
+        </div>
+
+        <div class="info-section">
+          <h3>{{ coffee.ProductName }}</h3>
+          <p>{{ coffee.Description }}</p>
+        </div>
+
+        <div class="action-section">
+          <button class="cart-btn-round" (click)="addToCart(coffee)">
+            <i class="shopping-cart-icon">🛒</i>
+          </button>
+        </div>
+      </div>
+
+      <div *ngIf="filteredCoffee().length === 0" class="no-data">
+        ไม่พบรายการเมนูประเภทนี้
+      </div>
+    </div>
+  </main>
+</div>

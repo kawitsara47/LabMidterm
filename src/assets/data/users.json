@@ -1,0 +1,18 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "jkboss@gmail.com",
+      "password": "bb34",
+      "fullName": "ภูริวัฒณ์ ไพศาล",
+      "position": "เจ้าของร้าน"
+    },
+    {
+      "id": 2,
+      "email": "jimmy@gamil.com",
+      "password": "j125",
+      "fullName": "จิตรพล โพธิวิหค",
+      "position": "พนักงาน"
+    }
+  ]
+}
